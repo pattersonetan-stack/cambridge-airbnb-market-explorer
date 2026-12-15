@@ -5,8 +5,15 @@ Source: Inside Airbnb, Get the Data (CC BY 4.0).
 https://insideairbnb.com/get-the-data/
 Purpose: Help prospective hosts compare asking prices, nearby competition
 and neighborhood review activity in Cambridge.
-AI coding partner: ChatGPT. App URL: not yet published.
-"""
+AI coding partner: ChatGPT. App URL: https://cambridge-airbnb-market-explorer.streamlit.app
+#[DEPLOY] IDENTIFY & EXPLAIN
+# Hosting platform: Streamlit Community Cloud
+# GitHub repository: pattersonetan-stack/cambridge-airbnb-market-explorer
+# Application URL: https://cambridge-airbnb-market-explorer.streamlit.app
+# Dependencies and configuration: streamlit, pandas, matplotlib, pydeck
+# Deployment issue encountered: A spelling error in requirements.txt
+# How the issue was resolved: Corrected matplotlip to matplotlib
+# How I verified successful deployment: Opened the URL in a private window ensuring app deployment and usage"""
 
 from pathlib import Path
 
